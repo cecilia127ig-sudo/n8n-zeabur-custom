@@ -13,7 +13,7 @@ RUN apt-get update && apt-get install -y \\
 RUN apt-get update && apt-get install -y fontconfig && rm -rf /var/lib/apt/lists/*
 
 # Install n8n globally
-RUN npm install -g n8n
+RUN npm install -g n8n@2.8.4
 
 # Create fonts directory
 RUN mkdir -p /usr/share/fonts/truetype/custom
